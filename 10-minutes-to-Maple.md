@@ -1,0 +1,1 @@
+Fastest way to set up a Docker instance of maple
