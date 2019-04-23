@@ -1,7 +1,7 @@
 **Maple** is a metadata and analytics web application built in Django Python. 
 
 Some features of the application are: 
-* Track data assets
+* A metadata repository to track data assets
 * Track data element to understand issues of data integrity
 * Track uses and roles of those assets
 * Track use of data assets in projects
