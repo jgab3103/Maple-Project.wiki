@@ -1,1 +1,5 @@
-asdfasdf
+There is a news module in the application, allowing managing optional putting on news to the front page of the application. I have left this in mostly as it is simple way of managing, team, and you need to find ways to build data science community. However, the reality is I am tempted to swap it out for somethign like MS Teams, or Confluence site. Using django as a community wiki space there is not much point doing this if you have something better, managing notifications, better to put them somewhere else. 
+
+The resources page is just static HTML, which I found is handy rather than handing a user of to, standard connectino information, getting started resources. 
+
+The module itself is dead simple, and if you can choose boolean, using files news/views.py, news/models.py. It supports markdown with a safe tag when it is rendered in. But it is a hacky way to do this. In the absence of something better feel free to use, or develop into messaging system for users
