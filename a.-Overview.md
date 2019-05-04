@@ -9,5 +9,6 @@ Some features of the application are:
 * API First set up, authentication and tracking, scaleability
 * Integration of data science
 
+Maple aims to be opinionated at UI, and movement and naming of data assets, but flexible in terms of the underlying implementation. It is possible to take this approach for small, and this project came out of working in many organisations, and needding to create a quick solution for the movement of information, and differing part so Tech. It is essentially a UI solution of what information should look like across the organisation. 
 
-
+Maple is simplicity and flexibility, modular web application. It makes an effort to avoid javascript heavy implementation, and takes organisational structure into account through its design. 
