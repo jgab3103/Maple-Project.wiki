@@ -6,6 +6,10 @@ This deployment will use Docker on Digital Ocean usilise <b>Postgres</b>, <b>Ngi
 
 For the sake of production, , I will provide  I will provide steps below for a guide for installation I will provide here will be for a Cloud deployment in Digital Ocean, using a seperate server for R Shiny Server, and the Django Application. The Maple will be deployed using Nginx and Gunicorn, pretty standard set up. It should give you a pretty good idea of the different bits and pieces for this application which will allow you to manage the config in a number of different settings. 
 
-## R Connect
+## Using R Connect
 
 Note that the application consists of two components. A stand along R Shiny Server, and the Maple Application itself. If you are swapping out out the R Shiny server for an R connect server, pay careful to managing the Authenticatino
+
+## Deploying as a Google cloud solution
+
+asdfas
