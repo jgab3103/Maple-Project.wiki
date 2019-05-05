@@ -1,3 +1,5 @@
+## Maple - A UI for Data Science
+
 **Maple** is a web application UI project to manage metadata and analytics for Data Science organisations. **Maple** is an open source web application to manage data science. Its sets out to solve the problem of having and moving information in organisations, and make it faster to work with data. It is a web application, some kind of metadata, data assets, users and roles, data requests, data governance solution, provides a safe space to incubate new tech. 
 
 I created this project as the last positions I have had, I will end up buildnig some king of web solutino I am in I will end up buidling  just as quick way to mange the tracking and movement of infromation. **Maple** is a pragmatic reponse to this. It is build using Django, using simple. any kind of SQL backend (the demo version has SQLITE), and Materialize css. Maple is really suited to orgnisations government, which have messy multiple settings. I have found in these settings that provision an internal server, 
