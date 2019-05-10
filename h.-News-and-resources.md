@@ -1,4 +1,6 @@
-There is a news module in the application, allowing managing optional putting on news to the front page of the application. I have left this in mostly as it is simple way of managing, team, and you need to find ways to build data science community. However, the reality is I am tempted to swap it out for somethign like MS Teams, or Confluence site. Using django as a community wiki space there is not much point doing this if you have something better, managing notifications, better to put them somewhere else. 
+There is a news module in the application, allowing managing optional putting on news to the front page of the application. I have left this in mostly as it is simple way of managing communication team, and you need to find ways to build data science community. 
+
+In the implmenetations to date, however, I have ended up swapping this out with somethign like MS Teams, or Confluence site. **Maple** is geared towards managing data assets and projects, requests, things that those products tend to do in a messy way, but it doesn't have sophistication in communication management that you would see in some of those other projects. Getting this right will depend on the overall culture of how information functions in the organisation. Using django as a community wiki space there is not much point doing this if you have something better, managing notifications, better to put them somewhere else. 
 
 The resources page is just static HTML, which I found is handy rather than handing a user of to, standard connectino information, getting started resources. 
 
