@@ -15,6 +15,7 @@ There are two applications underpinning the project, as well as an R analytics s
 * Track uses and roles of those assets
 * Track use of data assets in projects
 * Track the movement of data 
+* Manage approval chains typical (managing ethics approvals, inter-agency approvals etc.)
 * API First set up, authentication and tracking, scaleability
 * Integration of data science
 
