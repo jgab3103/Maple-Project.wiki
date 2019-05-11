@@ -2,7 +2,7 @@
 
 Don't like reading? No problem, just check out the <a href="#">demo</a>!
 
-**Maple** is a web application to manage metadata and analytics for Data Science organisations. It sets out to elegantly solve the problem of tracking data assets and data asset use, to provide a better,  experience for data scientists and more transparent data governance. 
+**Maple** is a web application to manage metadata and analytics for Data Science organisations. It sets out to elegantly solve the problem of tracking data elements and data assets, the users and roles of these data assets, and how data is used. It is a solution experience for data scientists and more transparent data governance. 
 
 As a UI solution, **Maple** is fairly opinionated: it provides a means a managing metadata, master data, users and roles, research, and request tracking, managing research. It also provides a way to manage data element lineage. As an architecture however, is aims to be platform agnostic, easy to integrate into existing solutions, and ready to scale, can be easily integrated into organisations of different technical maturity.
 
@@ -21,8 +21,12 @@ There are two applications underpinning the project, as well as an R analytics s
 
 The second, **Maple-API**, is far simpler, just a web layer to manage which together form a nice group of web services. For those who have seen OMDB data API, you will notice similar design approach. 
 
-The decision to use the python Django framework, not only because its so great to work with, but its a nice choice if you working in Data Science places. There is a nice synergy that starts to emerge using the same language for different ends. Its critical that you take data science teams pragmatic, in Data Science organizations, users of R and Python, address different  different cultures tend to emerge when you are building web, and this is one of the benefits. kind of SQL backend (the demo version has SQLITE), and Materialize css. Maple is really suited to orgnisations government, which have messy multiple settings. I have found in these settings that provision an internal server, You get really nice cross polination,  scientist types on the stack is also really good way for testing. 
+The decision to use the python Django framework has been made because, not only because its so great to work with, but its a really nice fit if you working in Data heavy places. There is a nice synergy that starts to emerge using the same language for different ends across analytics. I have found that this data science teams pragmatic, in Data Science organizations, users of R and Python, address different  different cultures tend to emerge when you are building web, and this is one of the benefits. kind of SQL backend (the demo version has SQLITE), and Materialize css. Maple is really suited to orgnisations government, which have messy multiple settings. I have found in these settings that provision an internal server, You get really nice cross polination,  scientist types on the stack is also really good way for testing. 
 
-This has been coupled coupled with a conscious decision to avoid JavaScript Again,  reality is that for Data Science heavy orgnisations, Javascript is a pain and it is far cleaner. There is some under the hood managing implementation of Material CSS. This also provides a nice delineation to move to typical SPA style apps with heavy web interatictivy into R Shiny apps, cleaner way to manage the skills sets in the organisation. 
+This has been coupled coupled with a conscious decision to avoid JavaScript heavy applications. I spent alot of years working with Angular or React, these days, interactivit web.  reality is that for Data Science heavy orgnisations, Javascript is a pain and it is far cleaner. There is some under the hood managing implementation of Material CSS. This also provides a nice delineation to move to typical SPA style apps with heavy web interatictivy into R Shiny apps, cleaner way to manage the skills sets in the organisation. 
 
+The code is robust, but still very much in beta. Will raise issues, get involved in this project let me know. 
+
+Jamie Gabriel
+<a href="#">La Data Vita</a>
 
