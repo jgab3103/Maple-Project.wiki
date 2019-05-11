@@ -17,3 +17,5 @@ Most ele that there is  notion of related assets, or assets that are umbrellas f
 **DataElements** and **DataAcceptedValues** is probably one of the most difficult models to get right. This has been simplified as much as possible
 
 **DataAssetRoles** are and note the choices, which typical you might been working in a data governance framework. 
+
+**DataAssetBreaches** here as well, and there are more complicated ways to manage breaches, layers of information. So the presence here is just that this is important. With breaches you, also forms etc
