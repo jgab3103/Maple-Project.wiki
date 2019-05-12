@@ -1,1 +1,19 @@
-asd
+The Logs module has the following modules found in <code>data_assets/models.py</code>: 
+
+<br/><b>DataAssets</b>
+<br/><b>DataElements</b>
+<br/><b>DataElementAcceptedValues </b>
+<br/><b>DataAssetRoles</b>
+<br/><b>DataAssetBreaches</b>
+
+<br/>The complete model architecture for this application can be found <a href="#">here</a>.
+
+<br/><b>Usage notes</b>
+
+The attributes in the **TasksAndNotes** model are typical of what you would see, and you might not need these, multiple business units in an organisation so just change to suit your needs. There are also some governance tracking here (such as tracking assets that might not be used. Like other assets, idea of related documentation. In government organisations in particular you will tend to see document repositories like HPRM, and while it would be nice to move away from this, you need to pragmatic. 
+
+Most ele that there is  notion of related assets, or assets that are umbrellas for assets, which is the focus of, to capture tree like structures. Note also that the attribute of <code>currently_active</code> acts as a filter to the front end view. 
+
+**DataElements** and **DataAcceptedValues** is probably one of the most difficult models to get right. This has been simplified as much as possible
+
+**DataAssetRoles** are and note the choices, which typical you might been working in a data governance framework. 
