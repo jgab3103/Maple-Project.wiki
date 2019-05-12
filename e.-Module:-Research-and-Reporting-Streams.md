@@ -1,9 +1,9 @@
 The Research and Reporting Stream module has the following modules found in <code>data_assets/models.py</code>: 
 
-<br/><b>DataProjects</b>
-<br/><b>DataProjectInvestigators</b>
-<br/><b>DataProjectOutput</b>
-<br/><b>DataProjectOutputInvestigator</b>
+<br/><b>DataStreams</b>
+<br/><b>DataStreamInvestigators</b>
+<br/><b>DataStreamOutput</b>
+<br/><b>DataStreamOutputInvestigator</b>
 <br/><b>RequiredApprovals</b>
 
 <br/>The complete model architecture for this application can be found <a href="#">here</a>.
