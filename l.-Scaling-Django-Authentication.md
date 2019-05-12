@@ -1,1 +1,1 @@
-The Maple project uses CAS authentication. You may not need this, quick installation, but managing multiple this will become important
+Coming soon
