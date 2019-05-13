@@ -2,7 +2,7 @@
 
 Don't like reading? No problem, just check out the <a href="#">demo</a>!
 
-**Maple** is a web application for metadata management and tracking analytics projects for organisations concerned with data science and analytics. It sets out to elegantly and intuitively solve the problems around tracking data assets, data elements, data user and role security, and managing data requests and projects. It is intended to make a life far simpler for anyone involved in an organisation's data science, data governance, research and reporting. 
+**Maple** is a web application for metadata, research and reporting programs of work, requests, and for organisations concerned with data science and analytics. It sets out to elegantly and intuitively solve the problems around tracking data assets, data elements, data users and roles, and managing data requests and projects. It is intended to make a life far simpler for anyone involved in an organisation's data science, reporting and data governance.
 
 As a UI solution, **Maple** is fairly opinionated. It provides a particular to manage and present metadata, master and reference data, users and role security, research programs of work, and data requests. It is also especially well suited to managing problems of data element lineage. 
 
