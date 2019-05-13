@@ -1,4 +1,4 @@
-Maple is just a couple of Django applications so how you move data into it has alot of flexibility. If you are setting up a standard environment for doing data science to scale, I would suggest the kind of set up below, but **Maple** is pretty plug and play components to manage typical data engineering and data science processes, microservices, api-first approach. Below is a high overview of the project's achitecture. 
+While **Maple** is predominantly geared to being a UI solution, if you are planning to scale, I would suggest some kind of variation of the architecture below. If you are setting up a standard environment for doing data science to scale, I would suggest the kind of set up below, but **Maple** is pretty plug and play components to manage typical data engineering and data science processes, microservices, api-first approach. Below is a high overview of the project's achitecture. 
 
 ![](https://github.com/jgab3103/maple-project/blob/master/Blank%20Diagram%20(3).png)
 
