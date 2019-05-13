@@ -2,16 +2,18 @@
 
 Don't like reading? No problem, just check out the <a href="#">demo</a>!
 
-**Maple** is a web application to manage metadata and analytics for Data Science organisations. It sets out to elegantly solve the problem of tracking data elements and data assets, the users and roles of these data assets, and how data is used. It is a solution experience for data scientists and more transparent data governance. 
+**Maple** is a web application for metadata management and tracking analytics projects for organisations concerned with data science and analytics. It sets out to elegantly solve the problem of tracking data assets, data elements, and the users, roles, requests and projects associated with them. It is intended to make a lot easier and simpler for anyone involved in data scientists, data governance, mandatory reporting, and web first analytics. 
 
-As a UI solution, **Maple** is fairly opinionated: it provides a means a managing metadata, master data, users and roles, research, and request tracking, managing research. It also provides a way to manage data element lineage. As an architecture however, is aims to be platform agnostic, easy to integrate into existing solutions, and ready to scale, can be easily integrated into organisations of different technical maturity.
+As a UI solution, **Maple** is fairly opinionated. It provides a particular way to go about managing metadata, master and reference data, users and roles, research programs pf work, data requests and data lineage. It was dIt also provides a way to manage data element lineage. 
 
-**Maple** has evolved as a code base from solving problems in the last few roles I have had in organisations, which been around doing data science and managing data governance, and has been designed to provide a easy to implement solution to manage the management and movement of information in organisations. Finding myself at different, analytics in a simple way. Balance of senior management needing transparency, and a good experience for data scientists, safety for governance. I needed a far more pragmatic decision that other metadata managements, and also intuitive tools. Many organisations will touch aspects of data assets in ad-hoc ways, and it becomes critical to build tools that can exist in differing IT, scale easily, and are easy to use. 
+As an overall approach to data science architecture however, **Maple** sets out to be flexible, and is easy to integrate into existing solutions and designed to be simple and intuitive to interact with. Its also well suited scaling, and is flexible to integrate into organisations that might have varying degrees of analytics and technical maturity.
 
-There are two applications underpinning the project, as well as an R analytics server. The first is the main application itself (just called **Maple**). A high level overview of its features include: 
+**Maple** started life as a bunch of Django Apps that I found to come in handy when going to roles around data science and data governance. Many of the roles I have had have been in places who have been undergoing a turburlent transition to data analytic. As such, **Maple** has a focus on the solving the basics around tracking and naming data assets, and being used to embed a culture of data science. **Maple** also aims to be pragmatic above all. It came about after not finding tools that were intuitive to manage data assets and users, and where I need the flexibility of scaleable solutions in more traditional big IT approaches. 
+
+**Maple** consists of a two Django applications underpinning the project, and id integrated to an R analytics server. The first is the main application itself (just called **Maple**) has the following features: 
  
-* A metadata repository to track data assets
-* Track data element to understand issues of data integrity
+* A metadata repository to track data assets, data elements, data users and roles
+* Functionality to manage data lineage of elements between assets
 * Track uses and roles of those assets
 * Track use of data assets in projects
 * Track the movement of data 
@@ -19,9 +21,9 @@ There are two applications underpinning the project, as well as an R analytics s
 * API First set up, authentication and tracking, scaleability
 * Integration of data science
 
-The second, **Maple-API**, is far simpler, just a web layer to manage which together form a nice group of web services. For those who have seen OMDB data API, you will notice similar design approach. 
+A second application, **Maple-API**, is far simpler, just being a web layer to manage which together form a nice group of web services. For those who have seen OMDB data API, you will notice similar design approach. 
 
-The decision to use the python Django framework has been made because, not only because its so great to work with, but its a really nice fit if you working in Data heavy places. There is a nice synergy that starts to emerge using the same language for different ends across analytics. I have found that this data science teams pragmatic, in Data Science organizations, users of R and Python, address different  different cultures tend to emerge when you are building web, and this is one of the benefits. kind of SQL backend (the demo version has SQLITE), and Materialize css. Maple is really suited to orgnisations government, which have messy multiple settings. I have found in these settings that provision an internal server, You get really nice cross polination,  scientist types on the stack is also really good way for testing. 
+The decision to use python Django framework has been made because, not only because its so great to work with, but its a really nice fit if you working in Data heavy places. There is a nice synergy that starts to emerge using the same language for different ends across analytics. I have found that this data science teams pragmatic, in Data Science organizations, users of R and Python, address different  different cultures tend to emerge when you are building web, and this is one of the benefits. kind of SQL backend (the demo version has SQLITE), and Materialize css. Maple is particualrly suited to orgnisations government, which have messy multiple settings. I have found in these settings that provision an internal server, You get really nice cross polination,  scientist types on the stack is also really good way for testing. 
 
 This has been coupled coupled with a conscious decision to avoid JavaScript heavy applications. I spent alot of years working with Angular or React, these days, interactivit web.  reality is that for Data Science heavy orgnisations, Javascript is a pain and it is far cleaner. There is some under the hood managing implementation of Material CSS. This also provides a nice delineation to move to typical SPA style apps with heavy web interatictivy into R Shiny apps, cleaner way to manage the skills sets in the organisation. 
 
