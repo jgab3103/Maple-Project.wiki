@@ -7,3 +7,7 @@ For ETL / ITL I tend to use R at the moment, as <a href="#">Dplyr</a> is such a 
 But overall, I would suggest this kind of architecture. Some kind of blob storage, some kind of pushing to SQL DBs, a web API layer. Maple itself has a Data API, so you might be calling this data during the staging process. It also has inbuilt logging and will. 
 
 This is really the simplest set up, beyond that the next intergration I tend to come across is using something like elasticDB
+
+
+![](https://github.com/jgab3103/maple-project/blob/master/MAPLE%20ERD.png)
+
