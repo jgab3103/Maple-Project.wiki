@@ -13,6 +13,3 @@ For the sake of production, , I will provide  I will provide steps below for a g
 
 Note that the application consists of two components. A stand along R Shiny Server, and the Maple Application itself. If you are swapping out out the R Shiny server for an R connect server, pay careful to managing the Authenticatino
 
-## Deploying as a Google cloud solution
-
-asdfas
