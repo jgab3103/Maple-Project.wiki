@@ -27,7 +27,7 @@ So why did I use the Django framework for Maple? Because its lightning fast for 
 
 **Maple** is also intentionally light on JavaScript and keeps things as clean as possible when it comes to styling (using out of the box materializecss). As powerful as frameworks like Angular and React are, they can lead to structural issues in managing resources in data focused organisations. This is also part of a wider strategy to to push complicated web interactivity tasks into things like R Shiny and Dash apps, apps, cleaner way to manage the skills sets in the organisation. 
 
-I hope you find **Maple** useful. The code, while robust,  still very much b To get involved in this project let me know. 
+I hope you find **Maple** useful. The code, while robust,  still very much beta. I will release it soon into an available github repository. To get involved in this project just get in touch.
 
 Jamie Gabriel<br/>
 <a href="#">La Data Vita</a>
