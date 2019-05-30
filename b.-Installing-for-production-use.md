@@ -1,6 +1,8 @@
 There are of course many different ways to set up these types of applications and the overall approach here is very simple, so you may have your own approach and that is fine. It is relatively straight forward to set this up on platforms such as Digital Ocean or Google Cloud and the decision will depend on how much you are planning to scale. 
 
-I will walk through a standard deployment below, pushing the project to a Digital Ocean on an Ubuntu Machine, which is pretty much the simplest production version you can do. Beyond that, I would suggest some kind of containerized deployment through something like Kubernetes (particularly if you are planning to spin up lots of data APIs)
+I will walk through a standard deployment below, pushing the project to a Digital Ocean on an Ubuntu Machine, which is pretty much the simplest production version you can do. Beyond that, I would suggest some kind of containerized deployment through something like Kubernetes (particularly if you are planning to spin up lots of data APIs). 
+
+If you are not quite sure where to start with this deployment (suppose you are a group of data science types new to the world of deployment) I would suggest getting comfortable with linux administration, and understand how Nginx works. 
 
 
 ## Deploying to Digital Ocean
