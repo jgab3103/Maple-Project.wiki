@@ -1,6 +1,5 @@
 ## Maple - A UI for Data Science
 
-Don't like reading eh? No problem, just check out the <a href="http://209.97.162.235/maple/">demo</a>!
 
 **Maple** is a web application for managing metadata, research and reporting programs of work, data requests, and is well suited for organisations involved with data science and analytics. **Maple** sets out to elegantly and intuitively solve problems that arise when tracking data assets, data elements, data users and roles, and managing data requests and data related projects. It aims to make life far simpler for anyone involved in at organisation's data science, reporting and analytics capability, or data management and governance.
 
